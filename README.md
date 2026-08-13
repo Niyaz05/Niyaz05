@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hey, I'm Niyaz 👋
 
-<!--
-**Niyaz05/Niyaz05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI/ML Developer | RAG | Computer Vision | Reinforcement Learning
 
-Here are some ideas to get you started:
+I'm interested in building AI systems that solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔭 Currently Working On
+
+- 🤖 Hybrid RAG systems
+- 🧠 Reinforcement Learning for serverless optimization
+- 👁️ Computer Vision
+- ⚙️ AI & Robotics
+
+## 🛠️ Tech Stack
+
+Python • C++ • PyTorch • OpenCV • FastAPI • LangChain  
+FAISS • PostgreSQL • Docker • AWS • Git
+
+## 🚀 Projects
+
+- Hybrid RAG
+- Serverless Cold-Start Optimization
+- Museum Artifact Restoration
+- Fresh Price
+
+## 📫 Contact
+
+📧 [shaikniyaz.work@gmail.com](mailto:shaikniyaz.work@gmail.com)
