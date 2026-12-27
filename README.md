@@ -23,6 +23,13 @@ FAISS • PostgreSQL • Docker • AWS • Git
 - Museum Artifact Restoration
 - Fresh Price
 
+## 📊 GitHub Stats
+
+<p align="center">
+  <img width="49%" src="https://vercel.app" alt="GitHub Stats" />
+  <img width="49%" src="https://vercel.app" alt="Top Languages" />
+</p>
+
 ## 📫 Contact
 
 📧 [shaikniyaz.work@gmail.com](mailto:shaikniyaz.work@gmail.com)
